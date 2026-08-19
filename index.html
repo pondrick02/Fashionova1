@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashionova1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container">
+            <img src="images/download.jpg" alt="" class="navbar-logo" />
+            <a class="navbar-brand text-uppercase" href="#">Fashionova</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq">FAQ</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="modal fade" tabindex="-1" id="booking-modal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Select Outfit</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="row g-2">
+                                <div class="col-sm-6">
+                                    <div class="form-floating">
+                                        <input id="email1" type="email" class="form-control"
+                                            placeholder="Your email address" />
+                                        <label for="email">Email address</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 bg">
+                                    <div class="form-floating">
+                                        <select id="select1" class="form-select">
+                                            <option value="">Kaftan, Nigeria 60,000</option>
+                                            <option value="">Senator, Nigeria 100,000</option>
+                                            <option value="">Agbada, Nigeria 120,000</option>
+                                        </select>
+                                        <label for="select">Pick a Design</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close</button>
+                        <button type="button" class="btn btn-primary">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hero-carousel" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="slide 1"></button>
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="1"
+                    aria-label="slide 2"></button>
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="2"
+                    aria-label="slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active c-item">
+                    <img src="images/669ce24eb70bb66beb327da2d0eacb90.jpg" class="d-block w-100 c-img" alt="..." />
+                    <div class="carousel-caption top-0 mt-4">
+                        <p class="fs-3 mt-5 text-uppercase">Discover Design</p>
+                        <h1 class="display-1 fw-bold text-capitalize">
+                            Fashionova
+                        </h1>
+                        <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal"
+                            data-bs-target="#booking-modal">Book Consult</button>
+                    </div>
+                </div>
+                <div class="carousel-item c-item">
+                    <img src="images/83deb740b0f0527296bab5a55864b420.jpg" class="d-block w-100 c-img" alt="..." />
+                    <div class="carousel-caption top-0 mt-4">
+                        <p class="fs-3 mt-5 text-uppercase">Greatest Designs Ever</p>
+                        <h1 class="display-1 fw-bold text-capitalize">
+                            3 Designs Available
+                        </h1>
+                        <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal"
+                            data-bs-target="#booking-modal">
+                            Choose Design</button>
+                    </div>
+                </div>
+                <div class="carousel-item c-item">
+                    <img src="images/8108ec06130b3a68c9ba64479da31a16.jpg" class="d-block w-100 c-img" alt="..." />
+                    <div class="carousel-caption top-0 mt-4">
+                        <p class="fs-3 mt-5 text-uppercase">Our Best Work</p>
+                        <h1 class="display-1 fw-bold text-capitalize">
+                            Senator
+                        </h1>
+                        <Button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal"
+                            data-bs-target="#booking-modal">
+                            Book a consultation
+                        </Button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </section>
+        <section class="iconns-section">
+            <div class="container h-100 d-flex align-items-center">
+                <div class=" row w-100 text-center fs-4">
+                    <div class="col-xl">
+                        <i class=" bi bi-airplane-fill me-2"></i>
+                        3 Very Good Designs
+                    </div>
+                    <div class="col-xl">
+                        <i class="bi bi-wallet-fill me-2"></i>
+                        Only pay 20% up front
+                    </div>
+                    <div class="col-xl">
+                        <i class="bi bi-patch-check-fill me-2"></i>
+                        We have over 500 customer
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="packages" class="pt-5">
+            <h2 class="text-center my-5">Packages</h2>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg">
+                        <div class="card">
+                            <img src="images/14761d46a0674b75d350170ef2241306.jpg" class="card-img-top" alt="..." />
+                            <div class="card-body">
+                                <h5 class="card-title fs-5">Kaftan - Pride of the North</h5>
+                                <p class="card-text fs-6 lh-base text-start text-nd-justify
+                                                    font-sans-serif">
+                                    The kaftan is most popular attire in the northern part of Nigeria
+                                    Every young man in the must have atleast 1 kaftan so if you don't have yours
+                                    visit our website and get yours today</p>
+                                <a href="#" class="btn btn-primary">Choose your Design</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg">
+                        <div class="card">
+                            <img src="images/5805781791bc4cddd1b495ed92552474.jpg" class="card-img-top" alt="..." />
+                            <div class="card-body">
+                                <h5 class="card-title fs-5">Senator - Pride of the Eastern Part of Nigeria</h5>
+                                <p class="card-text fs-6 lh-base text-start text-nd-justify
+                                                    font-sans-serif">
+                                    The Senator is most popular attire in the eastern part of Nigeria
+                                    Every young man in the must have atleast 1 Senator so if you don't have yours
+                                    visit our website and get yours today</p>
+                                <a href="#" class="btn btn-primary">Choose your Design</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg">
+                        <div class="card">
+                            <img src="images/af2b38c65f2c54118bec8546ff3538db.jpg" class="card-img-top" alt="..." />
+                            <div class="card-body">
+                                <h5 class="card-title fs-5">Agbada - Pride of the Western Part of Nigeria</h5>
+                                <p class="card-text fs-6 lh-base text-start text-nd-justify
+                                                    font-sans-serif">
+                                    The Agbada is most popular attire in the western part of Nigeria
+                                    Every young man in the must have atleast 1 Agbada so if you don't have yours
+                                    visit our website and get yours today</p>
+                                <a href="#" class="btn btn-primary">Choose your Design</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-md-5">
+            <h2 class="my-5 text-center">FAQ</h2>
+
+            <div class="container">
+                <div class="accordion w-75 mx-auto" id="accordionExampl">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                What Fashionova1 does</button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                We offer the Best designs in Nigeria including
+                                <strong>Kaftan</strong> (For the Northerners), <strong>Senators</strong>
+                                (For the igbos), and <strong>Agbada</strong> (For the Yorubas). International Designs
+                                coming soon!
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                How do get an attire</button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Getting an attire is easy! click <strong>Book consult</strong> on our page, select
+                                your choice and pay securely online, need help? call us <a href="tel:
+                                                                            +234">+234 912 791 7452</a> or email <a
+                                    href="mailto:fashionova@gmail.com">fashionova@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion=header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                What safety measures do you have in place?</button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Your Appearance is our priority. All attires include:
+                                <ul>
+                                    <li>Well trained tailors</li>
+                                    <li>Quality materials used</li>
+                                    <li>Ontime delivery dates</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container mb-5">
+            <div class="bg-dark py-5 mt-5">
+                <p class="display-5 mb-3">Fashionva1</p>
+                <p class="text-white-50 text-center">&copy; Copyright 2026 by Gnorizon. all right
+                    reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
